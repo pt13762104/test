@@ -26,7 +26,7 @@ jobs:
       - name: lscpu
         run: lscpu
       - name: Build
-        run: clang -std=c++23 -O3 -march=native -funroll-loops -ffast-math code.cpp
+        run: clang++ -std=c++23 -O3 -march=native -funroll-loops -ffast-math code.cpp
       - name: Run
         run: ./a.out
   build-arm:
@@ -40,6 +40,6 @@ jobs:
       - name: lscpu
         run: lscpu
       - name: Build
-        run: clang -std=c++23 -O3 -march=native -funroll-loops -ffast-math  code.cpp
+        run: clang++ -std=c++23 -O3 -march=native -funroll-loops -ffast-math  code.cpp
       - name: Run
         run: ./a.out
